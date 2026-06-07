@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atlasly — Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f7;
+      --text: #1a1a1a;
+      --muted: #666;
+      --accent: #2563eb;
+      --card: #fff;
+      --border: #e8e4df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111;
+        --text: #f5f5f5;
+        --muted: #aaa;
+        --card: #1a1a1a;
+        --border: #333;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .lang-switch {
+      margin-top: 16px;
+    }
+    .lang-switch a {
+      color: var(--accent);
+      margin-right: 16px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .lang-switch a:hover { text-decoration: underline; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.05rem;
+      margin: 0 0 12px;
+    }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 1.25rem; margin: 0; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Atlasly</h1>
+      <p class="updated" id="subtitle-tr">Gizlilik Politikası · Son güncelleme: 23 Mayıs 2026</p>
+      <p class="updated hidden" id="subtitle-en">Privacy Policy · Last updated: May 23, 2026</p>
+      <div class="lang-switch">
+        <a href="#" onclick="showLang('tr'); return false;">Türkçe</a>
+        <a href="#" onclick="showLang('en'); return false;">English</a>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE -->
+    <div id="content-tr">
+      <section>
+        <h2>Özet</h2>
+        <p>
+          Atlasly, kişisel harita posterleri oluşturmanı sağlayan bir iOS uygulamasıdır.
+          Posterlerin ve pin medyan <strong>cihazında</strong> saklanır; sunucularımızda hesap veya poster arşivi tutmuyoruz.
+        </p>
+      </section>
+
+      <section>
+        <h2>Topladığımız / işlediğimiz veriler</h2>
+        <ul>
+          <li><strong>Poster içeriği:</strong> başlık, alt başlık, konum, pin etiketleri, tarih ve notlar — yalnızca cihazında (SwiftData).</li>
+          <li><strong>Pin medyası:</strong> fotoğraf ve ses kayıtları — yalnızca cihazında; dışa aktarılan posterde görünmez.</li>
+          <li><strong>Konum:</strong> izin verirsen haritada mevcut konumunu göstermek için kullanılır.</li>
+          <li><strong>Fotoğraf galerisi / mikrofon:</strong> pin’lere medya eklemek için; yalnızca sen seçtiğinde.</li>
+          <li><strong>Harita araması:</strong> yazdığın arama metni, konum bulmak için MapTiler geocoding hizmetine gönderilir.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Veriler nerede saklanır?</h2>
+        <p>
+          Tüm posterler ve pin medyası uygulama sandbox’ında, cihazının Documents klasöründe tutulur.
+          Uygulamayı silersen bu veriler kalıcı olarak silinir.
+        </p>
+        <p>Atlasly kullanımı için hesap oluşturman gerekmez.</p>
+      </section>
+
+      <section>
+        <h2>Üçüncü taraf hizmetler</h2>
+        <ul>
+          <li><strong>MapTiler</strong> — harita karoları, stiller ve adres arama (<a href="https://www.maptiler.com/privacy-policy/" target="_blank" rel="noopener">MapTiler Gizlilik</a>)</li>
+          <li><strong>OpenStreetMap</strong> — harita verisi</li>
+          <li><strong>Instagram</strong> — @atlaslyy paylaşım linklerine tıklarsan Instagram uygulaması açılır (<a href="https://privacycenter.instagram.com/" target="_blank" rel="noopener">Meta Gizlilik</a>)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Çocuklar</h2>
+        <p>Atlasly 13 yaş altındaki çocuklara yönelik değildir.</p>
+      </section>
+
+      <section>
+        <h2>Hakların (KVKK)</h2>
+        <p>
+          Kişisel verilerin hakkında bilgi, düzeltme ve silme taleplerin için aşağıdaki iletişim kanallarından bize ulaşabilirsin.
+        </p>
+      </section>
+
+      <section>
+        <h2>İletişim</h2>
+        <p>
+          E-posta: <a href="mailto:DESTEK@EMAIL.COM">DESTEK@EMAIL.COM</a><br />
+          Instagram: <a href="https://instagram.com/atlaslyy" target="_blank" rel="noopener">@atlaslyy</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Değişiklikler</h2>
+        <p>
+          Bu politika zaman zaman güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır.
+        </p>
+      </section>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="content-en" class="hidden">
+      <section>
+        <h2>Summary</h2>
+        <p>
+          Atlasly is an iOS app for creating personal map posters.
+          Your posters and pin media are stored <strong>on your device</strong> only; we do not operate user accounts or cloud poster storage.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data we process</h2>
+        <ul>
+          <li><strong>Poster content:</strong> titles, locations, pin labels, dates, notes — stored locally (SwiftData).</li>
+          <li><strong>Pin media:</strong> photos and audio — on device only; not included on exported posters.</li>
+          <li><strong>Location:</strong> used only if you grant permission, to center the map.</li>
+          <li><strong>Photo library / microphone:</strong> only when you attach media to pins.</li>
+          <li><strong>Map search:</strong> search text is sent to MapTiler geocoding to find places.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Where data is stored</h2>
+        <p>
+          All posters and pin media remain in the app sandbox on your device.
+          Deleting the app permanently removes this data.
+        </p>
+        <p>No account is required to use Atlasly.</p>
+      </section>
+
+      <section>
+        <h2>Third-party services</h2>
+        <ul>
+          <li><strong>MapTiler</strong> — map tiles, styles, and geocoding (<a href="https://www.maptiler.com/privacy-policy/" target="_blank" rel="noopener">MapTiler Privacy</a>)</li>
+          <li><strong>OpenStreetMap</strong> — map data</li>
+          <li><strong>Instagram</strong> — optional links to @atlaslyy (<a href="https://privacycenter.instagram.com/" target="_blank" rel="noopener">Meta Privacy</a>)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Children</h2>
+        <p>Atlasly is not directed at children under 13.</p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          Email: <a href="mailto:berkeedeemir@gmail.com">berkeeseemir@gmail.com</a><br />
+          Instagram: <a href="https://instagram.com/atlaslyy" target="_blank" rel="noopener">@atlaslyy</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Changes</h2>
+        <p>This policy may be updated from time to time. The current version is always published on this page.</p>
+      </section>
+    </div>
+
+    <footer>© 2026 Atlasly</footer>
+  </div>
+
+  <script>
+    function showLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('subtitle-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('subtitle-en').classList.toggle('hidden', lang !== 'en');
+    }
+  </script>
+</body>
+</html>
